@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private research audit & verification records
+CONTENT_AUDIT.md
+
+# Testing & reports
+coverage/
+playwright-report/
+test-results/
+lighthouse-report*.json
+lighthouse-report*.html
+.screenshots/
+
+# IDE & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Wrangler
+.wrangler/
+.dev.vars
