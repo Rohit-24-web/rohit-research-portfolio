@@ -85,12 +85,11 @@ export const publications: Publication[] = [
     authors: ['Rohit P', 'Rithikkaa S. J.', 'Amirthalakshmi T. M.', 'Rahul S. G.'],
     highlightAuthor: 'Rohit P',
     venue: 'Machine Learning and Knowledge Extraction',
-    venueDetail: 'MDPI · Under major revision (not yet accepted or published)',
+    venueDetail: 'MDPI · Under review (not yet accepted or published)',
     year: 2026,
     status: 'Under review',
-    manuscriptId: 'make-4730214',
     abstract:
-      'Evaluates 11 predictive-uncertainty and feature-space shift detectors across four public ECG databases (MIT-BIH, INCART, SVDB, PTB-XL) plus SNGP while controlling for three nuisance confounders: class-composition shifts, preprocessing mismatches, and same-patient train/test overlap. Also evaluates causal vs. non-causal RR-interval models and temporal context under a frozen revision protocol (R1-2026.12.03).',
+      'Evaluates 11 predictive-uncertainty and feature-space shift detectors across four public ECG databases (MIT-BIH, INCART, SVDB, PTB-XL) plus SNGP while controlling for three nuisance confounders: class-composition shifts, preprocessing mismatches, and same-patient train/test overlap. Also evaluates causal vs. non-causal RR-interval models and temporal context under a frozen evaluation protocol.',
     methodology:
       'Frozen-protocol multi-database benchmark with one-factor preprocessing shift ladder (E6), 2,000-resample record-level cluster bootstrap, Holm–Bonferroni correction, and per-record error diagnosis.',
     keyFindings: [
@@ -104,7 +103,7 @@ export const publications: Publication[] = [
   title  = {What Do Uncertainty Scores Detect Under ECG Dataset Shift? A Confound-Aware Benchmark of Uncertainty and Feature-Space Detectors},
   author = {P, Rohit and S. J., Rithikkaa and T. M., Amirthalakshmi and S. G., Rahul},
   year   = {2026},
-  note   = {Submitted to Machine Learning and Knowledge Extraction (MDPI), Manuscript ID make-4730214; under major revision, not yet accepted or published},
+  note   = {Submitted to Machine Learning and Knowledge Extraction (MDPI); under review, not yet accepted or published},
   url    = {https://github.com/Rohit-24-web/ECG-Uncertainty-Dataset-Shift}
 }`,
     relatedProjectSlug: 'ecg-uncertainty-dataset-shift',

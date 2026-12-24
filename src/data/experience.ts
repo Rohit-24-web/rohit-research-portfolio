@@ -13,7 +13,7 @@ export const experience: Experience[] = [
     contributions: [
       'Co-authored a peer-reviewed BioMedInformatics article evaluating molecular fingerprint–descriptor fusion on scaffold-stratified external blood–brain barrier permeability benchmarks.',
       'First-authored the Research Square preprint examining leakage-controlled ConvLSTM forecasting of GRACE-derived terrestrial water storage over Tamil Nadu.',
-      'Led implementation and frozen-protocol revision experiments for a confound-aware ECG dataset-shift benchmark under major revision at MDPI MAKE, archived with SHA-256 verification on Figshare.',
+      'Led implementation and frozen-protocol experiments for a confound-aware ECG dataset-shift benchmark under review at MDPI MAKE, archived with SHA-256 verification on Figshare.',
     ],
     verificationStatus: 'verified-public',
     _evidence:

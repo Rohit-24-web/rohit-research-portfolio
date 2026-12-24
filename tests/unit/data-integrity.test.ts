@@ -47,12 +47,16 @@ describe('Portfolio data integrity', () => {
     }
   });
 
-  it('does not expose TODO, Lorem Ipsum, or placeholder strings in public fields', () => {
+  it('does not expose TODO, Lorem Ipsum, confidential manuscript IDs, or audit filenames in public fields', () => {
     const serialized = JSON.stringify({ projects, publications, researchArtifacts, technicalNotes });
     expect(serialized).not.toMatch(/\bLorem ipsum\b/i);
     expect(serialized).not.toMatch(/\bTODO\b/);
     expect(serialized).not.toMatch(/Passionate developer/i);
     expect(serialized).not.toMatch(/Welcome to my portfolio/i);
+    expect(serialized).not.toMatch(/make-4730214/i);
+    expect(serialized).not.toMatch(/R1-2026/i);
+    expect(serialized).not.toMatch(/major revision/i);
+    expect(serialized).not.toMatch(/CONTENT_AUDIT/i);
   });
 
   it('keeps Resume hidden when resumeUrl is undefined', () => {

@@ -40,7 +40,6 @@ export const PublicationList: React.FC<PublicationListProps> = ({
             <div className="pub-meta-col">
               <span className={getStatusClass(pub.status)}>{pub.status}</span>
               <span className="pub-year">{pub.publishedDate ?? pub.year}</span>
-              {pub.manuscriptId && <span className="pub-year">ID: {pub.manuscriptId}</span>}
             </div>
 
             <div>

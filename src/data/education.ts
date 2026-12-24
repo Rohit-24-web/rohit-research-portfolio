@@ -15,6 +15,6 @@ export const education: Education[] = [
       'Coursework and project focus across machine learning, biomedical signal processing, communication systems, and embedded hardware.',
     ],
     _evidence:
-      'Degree title discrepancy documented in CONTENT_AUDIT.md: publications list ECE affiliation; GitHub profile README states Computer and Communication Engineering.',
+      'Degree title intentionally kept neutral pending author confirmation: published affiliations list ECE; GitHub profile README states Computer and Communication Engineering.',
   },
 ];

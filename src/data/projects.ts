@@ -111,14 +111,14 @@ export const projects: Project[] = [
     status: 'Under review',
     verificationStatus: 'verified-public',
     summary:
-      'Confound-aware benchmark evaluating 11 predictive-uncertainty and feature-space shift detectors plus SNGP across four public ECG databases under a frozen revision protocol.',
+      'Confound-aware benchmark evaluating 11 predictive-uncertainty and feature-space shift detectors plus SNGP across four public ECG databases under a frozen evaluation protocol.',
     technology: ['Python', 'PyTorch', 'MC Dropout', 'Deep Ensembles', 'Mahalanobis / kNN', 'PhysioNet'],
     objective:
       'Determine what uncertainty and feature-space out-of-distribution scores actually detect under ECG dataset shift once class composition, preprocessing mismatches, and same-patient overlap are controlled.',
     problemStatement:
       'Deep ECG classifiers report >98% accuracy on standard splits yet degrade sharply across unseen patients and hospitals. Prior OOD evaluations frequently conflate genuine distribution shift with minority-class prevalence or pipeline mismatches.',
     approach:
-      'Designed a frozen-protocol benchmark (R1-2026.12.03) across MIT-BIH, INCART, SVDB, and PTB-XL with a one-factor preprocessing shift ladder (E6), causal vs. non-causal RR-interval experiments (E1–E5), and per-record error diagnosis.',
+      'Designed a frozen evaluation protocol across MIT-BIH, INCART, SVDB, and PTB-XL with a one-factor preprocessing shift ladder (E6), causal vs. non-causal RR-interval experiments (E1–E5), and per-record error diagnosis.',
     methodology: [
       '4th-order zero-phase Butterworth filter (0.5–40 Hz), polyphase resampling to 125 Hz, 1.2× median RR window padded to 187 samples, and per-beat [0, 1] scaling.',
       'Evaluated 11 shift scores across 4 families (softmax, MC dropout, deep ensembles + last-layer Laplace, Mahalanobis/kNN/GDA) plus SNGP.',
@@ -148,9 +148,9 @@ export const projects: Project[] = [
       { label: 'Record 213 Share', value: '93.3%', context: 'Of missed F beats in DS-2' },
     ],
     individualContribution:
-      'Lead author of the manuscript under major revision (make-4730214); maintains the public GitHub repository, frozen revision scripts, and Figshare v1.0.3 reproducibility archive.',
+      'Lead author of the submitted manuscript under review; maintains the public GitHub repository, frozen evaluation scripts, and Figshare v1.0.3 reproducibility archive.',
     limitations: [
-      'Under major revision at MDPI MAKE — not yet accepted or published.',
+      'Under review at MDPI MAKE — not yet accepted or published.',
       'MIT-BIH records 201 and 202 belong to the same patient across DS-1 and DS-2; INCART spans 75 records across 32 patients.',
       'Temporal context did not significantly outperform C_rr_causal on DS-1 CV (-0.020, Holm p = 0.57) or DS-2 (+0.025, Holm p = 1.0).',
       'PTB-XL lacks beat-level ground truth labels; no part of this work is clinically validated or deployment-ready.',

@@ -134,7 +134,6 @@ export interface Publication {
   codeUrl?: string;
   pdfUrl?: string;
   license?: string;
-  manuscriptId?: string;
   bibtex: string;
   relatedProjectSlug?: string;
   _evidence?: string;
