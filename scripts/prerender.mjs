@@ -171,9 +171,11 @@ for (const r of routes) {
   if (r.routePath === '/') {
     fs.writeFileSync(baseHtmlPath, html, 'utf8');
   } else {
-    const outDir = path.join(distDir, r.routePath.replace(/^\//, ''));
-    fs.mkdirSync(outDir, { recursive: true });
-    fs.writeFileSync(path.join(outDir, 'index.html'), html, 'utf8');
+    // Write flat .html files so Cloudflare Pages Clean URLs serves /path with HTTP 200 (no 308 redirect)
+    const rel = r.routePath.replace(/^\//, '');
+    const outFile = path.join(distDir, `${rel}.html`);
+    fs.mkdirSync(path.dirname(outFile), { recursive: true });
+    fs.writeFileSync(outFile, html, 'utf8');
   }
 }
 
